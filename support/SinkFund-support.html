@@ -1,0 +1,400 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SinkFund - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding: 40px 20px;
+            background: white;
+            border-radius: 18px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        h1 {
+            font-size: 36px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+        
+        .tagline {
+            font-size: 17px;
+            color: #86868b;
+            margin-bottom: 20px;
+        }
+        
+        .logo {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+        
+        section {
+            background: white;
+            border-radius: 18px;
+            padding: 40px;
+            margin-bottom: 30px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+        
+        h2 {
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: #1d1d1f;
+        }
+        
+        h3 {
+            font-size: 17px;
+            font-weight: 600;
+            margin-top: 24px;
+            margin-bottom: 12px;
+            color: #1d1d1f;
+        }
+        
+        p {
+            font-size: 16px;
+            color: #424245;
+            margin-bottom: 16px;
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #e5e5e7;
+            padding: 20px 0;
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+        }
+        
+        .faq-question {
+            font-size: 16px;
+            font-weight: 600;
+            color: #007aff;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+        
+        .faq-question:hover {
+            color: #0051d5;
+        }
+        
+        .toggle-icon {
+            font-size: 20px;
+            transition: transform 0.3s;
+        }
+        
+        .faq-answer {
+            display: none;
+            font-size: 15px;
+            color: #424245;
+            padding-top: 12px;
+        }
+        
+        .faq-answer.active {
+            display: block;
+        }
+        
+        .faq-question.active .toggle-icon {
+            transform: rotate(180deg);
+        }
+        
+        .contact-info {
+            background: #f5f5f7;
+            border-radius: 12px;
+            padding: 24px;
+            margin-bottom: 20px;
+        }
+        
+        .contact-info p {
+            margin-bottom: 8px;
+        }
+        
+        a {
+            color: #007aff;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            color: #0051d5;
+        }
+        
+        .button {
+            display: inline-block;
+            background-color: #007aff;
+            color: white;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+            margin-top: 16px;
+            transition: background-color 0.3s;
+        }
+        
+        .button:hover {
+            background-color: #0051d5;
+        }
+        
+        .warning {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 16px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+        
+        .warning p {
+            color: #856404;
+            margin-bottom: 0;
+        }
+        
+        .steps {
+            background-color: #f5f5f7;
+            border-radius: 12px;
+            padding: 20px;
+            margin-top: 16px;
+        }
+        
+        .steps ol {
+            margin-left: 20px;
+            color: #424245;
+            font-size: 15px;
+        }
+        
+        .steps li {
+            margin-bottom: 12px;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: #86868b;
+            font-size: 14px;
+        }
+        
+        footer p {
+            margin-bottom: 8px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 20px 16px;
+            }
+            
+            section {
+                padding: 24px;
+            }
+            
+            h1 {
+                font-size: 28px;
+            }
+            
+            h2 {
+                font-size: 24px;
+            }
+            
+            .logo {
+                font-size: 48px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">💰</div>
+            <h1>SinkFund</h1>
+            <p class="tagline">Budgétez vos dépenses irrégulières en toute simplicité</p>
+        </header>
+        
+        <section id="contact">
+            <h2>Nous contacter</h2>
+            <p>Vous avez une question, un problème ou une suggestion ? Nous serions ravis de vous aider.</p>
+            <div class="contact-info">
+                <h3>Email de support</h3>
+                <p>
+                    <strong>delkertz13@gmail.com</strong>
+                </p>
+                <p style="font-size: 14px; color: #86868b; margin-bottom: 0;">
+                    Nous répondons généralement dans les 24 heures.
+                </p>
+            </div>
+            <p style="color: #86868b; font-size: 15px;">
+                Pour les problèmes d'achat in-app, veuillez d'abord essayer la fonction "Restaurer les achats" ci-dessous.
+            </p>
+        </section>
+        
+        <section id="faq">
+            <h2>Questions fréquemment posées</h2>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Comment fonctionne le calcul du montant par paie ?</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    SinkFund divise automatiquement votre montant cible par le nombre de paies jusqu'à la date d'échéance. Par exemple, si vous devez économiser 600 € pour Noël d'ici 26 paies, l'application calculera automatiquement que vous devez mettre de côté ~23 € par paie. C'est simple, transparent et efficace.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Quelle est la limite de fonds gratuits ?</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    La version gratuite vous permet de créer et gérer jusqu'à 3 fonds. Pour débloquer un nombre illimité de fonds, vous pouvez faire un achat unique de 2,99 € dans les paramètres de l'application. Pas d'abonnement, pas de frais mensuels – juste un paiement unique.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Comment modifier la fréquence de paie ?</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Allez dans l'onglet "Paramètres" de l'application et sélectionnez votre fréquence de paie (hebdomadaire, bimensuel, ou mensuel). SinkFund recalculera automatiquement tous vos montants par paie en fonction de cette nouvelle fréquence. Pas besoin de modifier vos fonds existants.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Où sont stockées mes données ?</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Vos données sont sauvegardées localement sur votre iPhone dans le stockage de l'application. SinkFund ne synchronise pas vos données sur un serveur cloud ni ne les partage avec des tiers. Votre vie financière reste totalement privée. Vous pouvez exporter vos données en CSV depuis les Paramètres.
+                </div>
+            </div>
+            
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>Puis-je recevoir des rappels avant chaque échéance ?</span>
+                    <span class="toggle-icon">▼</span>
+                </div>
+                <div class="faq-answer">
+                    Oui ! SinkFund vous permet de configurer des notifications push pour vous rappeler les échéances imminentes de vos fonds. Vous contrôlez complètement la fréquence et le moment des rappels dans les Paramètres. Activez simplement les notifications pour l'application dans les réglages de votre iPhone.
+                </div>
+            </div>
+        </section>
+        
+        <section id="purchases">
+            <h2>Restaurer les achats</h2>
+            <p>
+                Si vous avez déjà acheté l'accès "Fonds illimités" sur un autre appareil ou après la réinstallation de l'application, vous pouvez restaurer votre achat.
+            </p>
+            
+            <div class="contact-info">
+                <h3>Comment restaurer vos achats</h3>
+                <div class="steps">
+                    <ol>
+                        <li>Ouvrez l'application SinkFund</li>
+                        <li>Allez dans l'onglet "Paramètres"</li>
+                        <li>Appuyez sur "Achats Premium"</li>
+                        <li>Sélectionnez "Restaurer les achats"</li>
+                        <li>Connectez-vous avec votre identifiant Apple si demandé</li>
+                        <li>Votre achat sera restauré en quelques secondes</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <p style="font-size: 15px; color: #86868b; margin-top: 20px;">
+                <strong>Besoin d'aide ?</strong> Si la restauration ne fonctionne pas, contactez-nous à delkertz13@gmail.com avec votre adresse e-mail Apple.
+            </p>
+        </section>
+        
+        <section id="delete-data">
+            <h2>Supprimer vos données</h2>
+            <p>
+                Vous souhaitez recommencer à zéro ou supprimer complètement vos données de SinkFund ?
+            </p>
+            
+            <div class="warning">
+                <p><strong>⚠️ Attention :</strong> Cette action supprimera définitivement tous vos fonds, contributions et historiques. Elle ne peut pas être annulée.</p>
+            </div>
+            
+            <div class="contact-info">
+                <h3>Comment supprimer vos données</h3>
+                <div class="steps">
+                    <ol>
+                        <li>Ouvrez l'application SinkFund</li>
+                        <li>Allez dans l'onglet "Paramètres"</li>
+                        <li>Faites défiler jusqu'au bas de l'écran</li>
+                        <li>Appuyez sur "Supprimer toutes les données"</li>
+                        <li>Confirmez votre choix quand vous êtes invité</li>
+                        <li>Tous vos fonds seront supprimés et l'application réinitialisée</li>
+                    </ol>
+                </div>
+            </div>
+            
+            <h3>Alternative : Désinstaller l'application</h3>
+            <p>
+                Vous pouvez également simplement supprimer l'application de votre iPhone. Ses données seront automatiquement supprimées. Si vous décidez de la réinstaller plus tard, vous commencerez avec une ardoise vierge (ou pouvez restaurer votre achat premium si applicable).
+            </p>
+            
+            <p style="font-size: 15px; color: #86868b; margin-top: 20px;">
+                <strong>Besoin d'aide pour votre compte ?</strong> Contactez-nous à delkertz13@gmail.com pour toute question sur la suppression de données ou la gestion de compte.
+            </p>
+        </section>
+        
+        <footer>
+            <p><strong>SinkFund</strong> — Budgétiser vos dépenses irrégulières</p>
+            <p>© 2025 SinkFund. Tous droits réservés.</p>
+            <p style="margin-top: 20px; font-size: 13px;">Pour les demandes d'accès, de rectification ou de suppression de données, veuillez nous contacter.</p>
+        </footer>
+    </div>
+    
+    <script>
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const isActive = answer.classList.contains('active');
+            
+            // Fermer tous les autres éléments
+            document.querySelectorAll('.faq-answer.active').forEach(item => {
+                if (item !== answer) {
+                    item.classList.remove('active');
+                    item.previousElementSibling.classList.remove('active');
+                }
+            });
+            
+            // Basculer l'élément courant
+            if (isActive) {
+                answer.classList.remove('active');
+                element.classList.remove('active');
+            } else {
+                answer.classList.add('active');
+                element.classList.add('active');
+            }
+        }
+    </script>
+</body>
+</html>
+```

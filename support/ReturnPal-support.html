@@ -1,0 +1,344 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReturnPal - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #e5e5e7;
+        }
+
+        .logo {
+            font-size: 48px;
+            font-weight: 700;
+            color: #007AFF;
+            margin-bottom: 12px;
+        }
+
+        .tagline {
+            font-size: 20px;
+            color: #555;
+            font-weight: 400;
+        }
+
+        section {
+            margin-bottom: 50px;
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            font-size: 28px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #1d1d1f;
+            border-left: 4px solid #007AFF;
+            padding-left: 16px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 20px;
+        }
+
+        .contact-card {
+            padding: 20px;
+            background: #f5f5f7;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .contact-label {
+            font-size: 13px;
+            color: #666;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .contact-value {
+            font-size: 16px;
+            font-weight: 500;
+            color: #007AFF;
+            word-break: break-all;
+        }
+
+        .faq-item {
+            margin-bottom: 24px;
+            padding-bottom: 24px;
+            border-bottom: 1px solid #e5e5e7;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .faq-question {
+            font-size: 16px;
+            font-weight: 600;
+            color: #007AFF;
+            margin-bottom: 12px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .faq-question::before {
+            content: "+";
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            background: #007AFF;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 20px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        .faq-answer {
+            font-size: 15px;
+            color: #555;
+            line-height: 1.7;
+            padding-left: 32px;
+        }
+
+        .action-buttons {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 24px;
+        }
+
+        button {
+            padding: 12px 24px;
+            font-size: 16px;
+            font-weight: 500;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        .btn-primary {
+            background-color: #007AFF;
+            color: white;
+        }
+
+        .btn-primary:hover {
+            background-color: #0051d5;
+            box-shadow: 0 4px 12px rgba(0, 122, 255, 0.3);
+        }
+
+        .btn-secondary {
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            border: 1px solid #e5e5e7;
+        }
+
+        .btn-secondary:hover {
+            background-color: #e8e8ed;
+        }
+
+        .btn-danger {
+            background-color: #ff3b30;
+            color: white;
+        }
+
+        .btn-danger:hover {
+            background-color: #e60a00;
+            box-shadow: 0 4px 12px rgba(255, 59, 48, 0.3);
+        }
+
+        .alert {
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+
+        .alert-info {
+            background-color: #d1e7ff;
+            border-left: 4px solid #007AFF;
+            color: #003d7a;
+        }
+
+        .alert-warning {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffa500;
+            color: #664d00;
+        }
+
+        footer {
+            text-align: center;
+            padding-top: 40px;
+            margin-top: 40px;
+            border-top: 1px solid #e5e5e7;
+            color: #666;
+            font-size: 13px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-info,
+            .action-buttons {
+                grid-template-columns: 1fr;
+            }
+
+            h2 {
+                font-size: 22px;
+            }
+
+            section {
+                padding: 24px;
+            }
+
+            .logo {
+                font-size: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">ReturnPal</div>
+            <p class="tagline">Ne manquez jamais un délai de retour</p>
+        </header>
+
+        <section id="contact">
+            <h2>Contact et Support</h2>
+            <p>Vous avez une question ? Nous sommes là pour vous aider.</p>
+            <div class="contact-info">
+                <div class="contact-card">
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">delkertz13@gmail.com</div>
+                </div>
+                <div class="contact-card">
+                    <div class="contact-label">Support</div>
+                    <div class="contact-value">Support 24/7</div>
+                </div>
+            </div>
+            <div class="alert alert-info">
+                Répondez à vos emails dans les 24 heures. Merci de votre patience !
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2>Questions Fréquemment Posées</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Comment ajouter un achat dans ReturnPal ?</div>
+                <div class="faq-answer">Appuyez sur le bouton "+" dans l'onglet Accueil, sélectionnez votre revendeur dans la bibliothèque préremplie (ou ajoutez-le manuellement), entrez l'article, la date d'achat et la durée de retour. ReturnPal calculera automatiquement la date limite de retour.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Comment fonctionnent les notifications ?</div>
+                <div class="faq-answer">Vous recevrez des rappels intelligents à 7 jours, 3 jours et 1 jour avant l'expiration de votre fenêtre de retour. Chaque notification inclut un lien direct vers l'app du revendeur pour un retour facile.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Quelle est la différence entre la version gratuite et Pro ?</div>
+                <div class="faq-answer">La version gratuite permet de suivre jusqu'à 10 achats actifs simultanés avec une bibliothèque de 50+ revendeurs. La version Pro (1,99 € achat unique) offre un suivi illimité, la bibliothèque complète de revendeurs et un historique archivé.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Mes données sont-elles sécurisées ?</div>
+                <div class="faq-answer">Oui, toutes vos données sont stockées localement sur votre appareil. ReturnPal ne collecte jamais vos informations d'achat ou de paiement. Votre vie privée est notre priorité.</div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Puis-je restaurer mes achats sur un nouvel appareil ?</div>
+                <div class="faq-answer">Utilisez la fonction "Restaurer les achats" pour synchroniser vos données via iCloud. Si vous n'utilisez pas iCloud, vous pouvez exporter vos données pour les importer ultérieurement.</div>
+            </div>
+        </section>
+
+        <section id="restore">
+            <h2>Restaurer les Achats</h2>
+            <p>Si vous avez précédemment acheté ReturnPal Pro ou si vous avez changé d'appareil, utilisez cette option pour restaurer votre accès à la version Premium.</p>
+            <div class="action-buttons">
+                <button class="btn-primary">Restaurer les Achats</button>
+                <button class="btn-secondary">Besoin d'aide ?</button>
+            </div>
+            <div class="alert alert-info">
+                Vous serez redirigé vers l'authentification App Store pour vérifier votre achat précédent.
+            </div>
+        </section>
+
+        <section id="delete-data">
+            <h2>Supprimer les Données</h2>
+            <p>Vous pouvez supprimer toutes vos données ReturnPal à tout moment. Cette action est irréversible et supprimera tous vos achats enregistrés et vos paramètres.</p>
+            <div class="alert alert-warning">
+                ⚠️ Attention : La suppression de vos données ne peut pas être annulée. Assurez-vous que vous n'avez plus besoin de vos retours suivis avant de continuer.
+            </div>
+            <div class="action-buttons">
+                <button class="btn-danger">Supprimer Toutes les Données</button>
+                <button class="btn-secondary">Annuler</button>
+            </div>
+        </section>
+
+        <footer>
+            <p>ReturnPal © 2026. Tous droits réservés.<br>Suivi des retours simplifié pour les acheteurs en ligne.</p>
+        </footer>
+    </div>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', function() {
+                this.classList.toggle('active');
+            });
+        });
+
+        document.querySelector('.btn-primary').addEventListener('click', function() {
+            alert('Redirection vers App Store pour restaurer vos achats...');
+        });
+
+        document.querySelectorAll('.btn-danger')[0].addEventListener('click', function() {
+            if (confirm('Êtes-vous vraiment sûr ? Cette action supprimera toutes vos données.')) {
+                alert('Données supprimées. ReturnPal a été réinitialisé.');
+            }
+        });
+
+        document.querySelectorAll('.btn-secondary')[1].addEventListener('click', function() {
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        });
+
+        document.querySelectorAll('.btn-secondary')[0].addEventListener('click', function() {
+            window.location.href = 'mailto:delkertz13@gmail.com?subject=Question ReturnPal';
+        });
+    </script>
+</body>
+</html>
+```

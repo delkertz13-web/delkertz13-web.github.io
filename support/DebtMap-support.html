@@ -1,0 +1,338 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DebtMap - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1f;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding: 30px 0;
+            background: linear-gradient(135deg, #007AFF 0%, #0051D5 100%);
+            color: white;
+            border-radius: 20px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        section {
+            background: white;
+            margin-bottom: 30px;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        section h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: #1d1d1f;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f5f5f7;
+        }
+
+        .contact-info {
+            background: #f5f5f7;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+
+        .contact-info p {
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        .contact-info a {
+            color: #007AFF;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .contact-info a:hover {
+            text-decoration: underline;
+        }
+
+        .faq-item {
+            margin-bottom: 25px;
+            padding-bottom: 25px;
+            border-bottom: 1px solid #f5f5f7;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .faq-question {
+            font-size: 16px;
+            font-weight: 600;
+            color: #007AFF;
+            margin-bottom: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+        }
+
+        .faq-question::before {
+            content: "→";
+            margin-right: 10px;
+            font-size: 18px;
+        }
+
+        .faq-answer {
+            font-size: 15px;
+            color: #424245;
+            line-height: 1.8;
+            margin-left: 28px;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 12px 24px;
+            margin-top: 15px;
+            background-color: #007AFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            font-size: 15px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .button:hover {
+            background-color: #0051D5;
+        }
+
+        .button.secondary {
+            background-color: #f5f5f7;
+            color: #007AFF;
+        }
+
+        .button.secondary:hover {
+            background-color: #e8e8ed;
+        }
+
+        .button.danger {
+            background-color: #ff3b30;
+        }
+
+        .button.danger:hover {
+            background-color: #e62817;
+        }
+
+        .info-box {
+            background: #f5f5f7;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            font-size: 14px;
+            color: #424245;
+        }
+
+        .warning {
+            border-left: 4px solid #ff3b30;
+            padding-left: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #666;
+            font-size: 14px;
+        }
+
+        footer a {
+            color: #007AFF;
+            text-decoration: none;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px 15px;
+            }
+
+            header {
+                padding: 20px;
+                margin-bottom: 30px;
+            }
+
+            header h1 {
+                font-size: 24px;
+            }
+
+            section {
+                padding: 20px;
+            }
+
+            section h2 {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>DebtMap</h1>
+            <p>Centre d'assistance</p>
+        </header>
+
+        <section id="contact">
+            <h2>Nous Contacter</h2>
+            <p>Des questions sur DebtMap ? Nous sommes là pour vous aider. N'hésitez pas à nous écrire directement.</p>
+            <div class="contact-info">
+                <p><strong>Email :</strong> <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a></p>
+                <p>Nous répondons généralement dans les 24 heures.</p>
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2>Questions Fréquemment Posées</h2>
+
+            <div class="faq-item">
+                <div class="faq-question">Quelle est la différence entre la méthode Snowball et Avalanche ?</div>
+                <div class="faq-answer">
+                    <strong>Snowball :</strong> Rembourse d'abord les petites dettes (psychologiquement motivant avec des victoires rapides).<br><br>
+                    <strong>Avalanche :</strong> Rembourse d'abord les dettes au taux d'intérêt le plus élevé (économise le plus d'argent sur le long terme).<br><br>
+                    DebtMap calcule et visualise les deux stratégies pour vous aider à choisir celle qui vous convient.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Mes données sont-elles sécurisées ?</div>
+                <div class="faq-answer">
+                    Oui, absolument. DebtMap fonctionne 100% hors ligne. Aucune donnée personnelle n'est envoyée à un serveur, stockée en cloud ou partagée. Vos informations financières restent uniquement sur votre téléphone, sous le contrôle total de l'App Store et des protections de sécurité d'iOS.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Puis-je simuler un paiement supplémentaire chaque mois ?</div>
+                <div class="faq-answer">
+                    Oui ! DebtMap dispose d'un simulateur "Et si je payais X€ de plus par mois ?" qui montre instantanément l'impact sur votre date de libération totale. C'est un excellent outil pour voir combien de temps vous gagnerez en augmentant vos paiements.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Comment fonctionne le calcul des intérêts ?</div>
+                <div class="faq-answer">
+                    DebtMap utilise un calcul d'intérêt composé basé sur le taux annuel que vous entrez, appliqué mensuellement. Le montant des intérêts est recalculé chaque mois en fonction du solde restant et de votre paiement mensuel, ce qui refléte la réalité de vos dettes.
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-question">Puis-je récupérer mon achat si je change de téléphone ?</div>
+                <div class="faq-answer">
+                    Oui. Utilisez la fonction "Restaurer les achats" (voir ci-dessous) sur votre nouveau téléphone avec le même compte Apple. Si vous avez acheté DebtMap, vous n'aurez pas à payer à nouveau. C'est garanti par le système d'App Store.
+                </div>
+            </div>
+        </section>
+
+        <section id="restore">
+            <h2>Restaurer l'Achat</h2>
+            <p>Si vous avez acheté DebtMap sur un autre appareil ou après une réinstallation, utilisez cette option pour restaurer votre accès sans frais supplémentaires.</p>
+            <div class="info-box">
+                <strong>Comment faire :</strong>
+                <ol style="margin-left: 20px; margin-top: 10px;">
+                    <li>Ouvrez DebtMap</li>
+                    <li>Allez dans Paramètres (icône roue)</li>
+                    <li>Appuyez sur "Restaurer les achats"</li>
+                    <li>Connectez-vous avec le même identifiant Apple</li>
+                </ol>
+            </div>
+            <button class="button">Gérer les Achats App Store</button>
+            <p style="margin-top: 15px; font-size: 14px; color: #666;">
+                Vous serez redirigé vers l'App Store où vous pouvez voir l'historique de vos achats et les gérer.
+            </p>
+        </section>
+
+        <section id="delete-data">
+            <h2>Supprimer Mes Données</h2>
+            <p>DebtMap stocke toutes vos données localement sur votre appareil. Vous pouvez les supprimer à tout moment.</p>
+
+            <div class="info-box warning">
+                <strong>⚠️ Important :</strong> La suppression de vos données est irréversible. Tous vos profils de dettes, simulations et historique seront perdus. Assurez-vous de vraiment vouloir procéder avant de continuer.
+            </div>
+
+            <div style="margin-top: 20px;">
+                <h4 style="font-size: 14px; margin-bottom: 10px;">Option 1 : Supprimer depuis l'app</h4>
+                <p style="font-size: 14px; color: #666; margin-bottom: 15px;">
+                    Allez dans Paramètres → Gestion des données → Supprimer toutes mes données
+                </p>
+
+                <h4 style="font-size: 14px; margin-bottom: 10px;">Option 2 : Désinstaller l'app</h4>
+                <p style="font-size: 14px; color: #666; margin-bottom: 15px;">
+                    Appuyez longuement sur l'icône DebtMap → Supprimer l'app → Supprimer l'app
+                </p>
+
+                <h4 style="font-size: 14px; margin-bottom: 10px;">Option 3 : Réinitialiser l'iPhone</h4>
+                <p style="font-size: 14px; color: #666; margin-bottom: 15px;">
+                    Réglages → Général → Transférer ou réinitialiser → Réinitialiser → Effacer le contenu et les réglages
+                </p>
+            </div>
+
+            <button class="button danger">Supprimer Mes Données</button>
+            <p style="margin-top: 15px; font-size: 13px; color: #ff3b30; font-weight: 500;">
+                Cette action est irréversible.
+            </p>
+        </section>
+
+        <section style="background: #f5f5f7; border: 1px solid #d5d5d7;">
+            <h2>Vous N'avez Pas Trouvé Votre Réponse ?</h2>
+            <p>Si votre question n'est pas dans la FAQ, envoyez-nous un email. Nous serions ravis de vous aider.</p>
+            <a href="mailto:delkertz13@gmail.com" class="button">Envoyer un Email</a>
+        </section>
+    </div>
+
+    <footer>
+        <p><strong>DebtMap</strong> — Prenez le contrôle de vos dettes</p>
+        <p style="margin-top: 10px; font-size: 12px;">
+            Version 1.0 | <a href="#">Conditions d'utilisation</a> | <a href="#">Politique de confidentialité</a>
+        </p>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const answer = question.nextElementSibling;
+                answer.style.display = answer.style.display === 'none' ? 'block' : 'none';
+            });
+        });
+    </script>
+</body>
+</html>
+```

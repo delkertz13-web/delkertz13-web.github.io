@@ -1,0 +1,334 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreezerLog - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;
+            background-color: #f5f5f7;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #000;
+                color: #f5f5f7;
+            }
+        }
+        
+        header {
+            background-color: #fff;
+            border-bottom: 1px solid #e5e5e7;
+            padding: 24px 0;
+            text-align: center;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            header {
+                background-color: #1d1d1d;
+                border-bottom-color: #424245;
+            }
+        }
+        
+        .header-content {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .logo {
+            font-size: 32px;
+            font-weight: 700;
+            color: #007AFF;
+            margin-bottom: 8px;
+        }
+        
+        .subtitle {
+            font-size: 14px;
+            color: #666;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            .subtitle {
+                color: #a1a1a6;
+            }
+        }
+        
+        main {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        section {
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 32px;
+            border: 1px solid #e5e5e7;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            section {
+                background-color: #1d1d1d;
+                border-color: #424245;
+            }
+        }
+        
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            color: #000;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            h2 {
+                color: #f5f5f7;
+            }
+        }
+        
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-top: 20px;
+            margin-bottom: 12px;
+            color: #000;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            h3 {
+                color: #f5f5f7;
+            }
+        }
+        
+        p {
+            font-size: 15px;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            p {
+                color: #e8e8ed;
+            }
+        }
+        
+        a {
+            color: #007AFF;
+            text-decoration: none;
+        }
+        
+        a:hover {
+            opacity: 0.7;
+        }
+        
+        .contact-info {
+            background-color: #f5f5f7;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 16px;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            .contact-info {
+                background-color: #2a2a2e;
+            }
+        }
+        
+        .faq-item {
+            border-bottom: 1px solid #e5e5e7;
+            padding-bottom: 24px;
+            margin-bottom: 24px;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            .faq-item {
+                border-bottom-color: #424245;
+            }
+        }
+        
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        
+        .button {
+            display: inline-block;
+            background-color: #007AFF;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 15px;
+            font-weight: 500;
+            text-decoration: none;
+            margin-top: 16px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+        
+        .button:hover {
+            background-color: #0051d5;
+        }
+        
+        .button-secondary {
+            background-color: #e5e5e7;
+            color: #000;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            .button-secondary {
+                background-color: #424245;
+                color: #f5f5f7;
+            }
+        }
+        
+        .button-secondary:hover {
+            opacity: 0.8;
+        }
+        
+        .warning {
+            background-color: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 8px;
+            padding: 16px;
+            margin-top: 16px;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            .warning {
+                background-color: #332701;
+                border-color: #664d03;
+            }
+        }
+        
+        footer {
+            text-align: center;
+            padding: 24px;
+            font-size: 13px;
+            color: #666;
+            border-top: 1px solid #e5e5e7;
+            margin-top: 40px;
+        }
+        
+        @media (prefers-color-scheme: dark) {
+            footer {
+                color: #a1a1a6;
+                border-top-color: #424245;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <div class="logo">🧊 FreezerLog</div>
+            <div class="subtitle">Support & Ressources</div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Section Contact -->
+        <section>
+            <h2>Nous Contacter</h2>
+            <p>Vous avez une question ou un problème avec FreezerLog? Nous sommes là pour vous aider!</p>
+            <div class="contact-info">
+                <h3>Email Support</h3>
+                <p>
+                    <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a>
+                </p>
+                <p style="font-size: 13px; color: #666; margin-top: 8px;">
+                    Temps de réponse habituel: 24-48 heures
+                </p>
+            </div>
+        </section>
+
+        <!-- Section FAQ -->
+        <section>
+            <h2>Questions Fréquentes</h2>
+            
+            <div class="faq-item">
+                <h3>Comment ajouter un article à mon congélateur?</h3>
+                <p>C'est simple! Appuyez sur le bouton "+" en bas de l'écran, entrez le nom de l'article, la quantité et la date de congélation. FreezerLog vous classera automatiquement les articles par ancienneté. Vous pouvez aussi ajouter une zone de rangement (étagère supérieure, inférieure, porte) pour retrouver vos articles plus facilement.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Comment fonctionne la vue "Use First"?</h3>
+                <p>La vue "Use First" affiche automatiquement vos articles les plus anciens en premier. Cela vous aide à utiliser les aliments avant qu'ils ne se dégradent. Les articles les plus proches de leur date limite d'utilisation sont mis en avant avec une alerte visuelle, vous évitant ainsi le gaspillage alimentaire.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Puis-je utiliser FreezerLog pour plusieurs congélateurs?</h3>
+                <p>La version gratuite supporte un congélateur. Si vous avez plusieurs congélateurs (par exemple, un grand congélateur de garage et un petit dans votre cuisine), vous pouvez passer à la version Pro à $1.99 pour gérer jusqu'à 5 congélateurs différents simultanément.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Comment FreezerLog me suggère des recettes?</h3>
+                <p>FreezerLog analyse automatiquement les articles qui approchent de leur date limite d'utilisation et vous suggère des recettes pertinentes. Ces suggestions fonctionnent hors ligne, directement sur votre téléphone, sans avoir besoin d'une connexion Internet. C'est une excellente façon d'utiliser vos aliments avant qu'ils ne se dégradent.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Y a-t-il une limite au nombre d'articles?</h3>
+                <p>La version gratuite vous permet de tracker jusqu'à 20 articles. Pour un suivi illimité avec plusieurs congélateurs et fonctionnalités avancées, passez à FreezerLog Pro pour un achat unique de $1.99. Pas d'abonnement, pas de publicités — juste une application efficace.</p>
+            </div>
+        </section>
+
+        <!-- Section Restore Purchase -->
+        <section>
+            <h2>Restaurer l'Achat</h2>
+            <p>Si vous avez acheté FreezerLog Pro sur un autre appareil ou après une réinstallation, vous pouvez restaurer votre achat sans frais supplémentaires.</p>
+            <p><strong>Pour restaurer votre achat Pro:</strong></p>
+            <ol style="margin-left: 20px; margin-bottom: 16px;">
+                <li>Ouvrez FreezerLog</li>
+                <li>Allez dans Paramètres (icône d'engrenage en bas à droite)</li>
+                <li>Appuyez sur "Restaurer l'Achat"</li>
+                <li>Connectez-vous avec votre identifiant Apple</li>
+                <li>Vos accès Pro seront restaurés instantanément</li>
+            </ol>
+            <p style="font-size: 13px; color: #666;">Si vous rencontrez des problèmes lors de la restauration, contactez-nous à <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a>.</p>
+        </section>
+
+        <!-- Section Delete Data -->
+        <section>
+            <h2>Supprimer vos Données</h2>
+            <p>Vous pouvez supprimer toutes vos données de FreezerLog à tout moment. Cette action est irréversible.</p>
+            <p><strong>Pour supprimer tous vos données:</strong></p>
+            <ol style="margin-left: 20px; margin-bottom: 16px;">
+                <li>Ouvrez FreezerLog</li>
+                <li>Allez dans Paramètres (icône d'engrenage en bas à droite)</li>
+                <li>Faites défiler vers le bas et sélectionnez "Supprimer toutes les données"</li>
+                <li>Confirmez l'action quand FreezerLog vous le demande</li>
+            </ol>
+            <div class="warning">
+                <strong>Attention:</strong> Cette action supprimera définitivement tous vos articles, zones de rangement et préférences. Elle ne peut pas être annulée. Assurez-vous que vous voulez vraiment supprimer toutes vos données avant de confirmer.
+            </div>
+            <p style="margin-top: 16px; font-size: 13px; color: #666;">Si vous avez besoin d'une sauvegarde de vos données avant suppression, veuillez nous contacter à <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a>.</p>
+        </section>
+
+        <!-- Section Politique de Confidentialité -->
+        <section>
+            <h2>Politique de Confidentialité</h2>
+            <p>FreezerLog respecte votre vie privée. Toutes vos données de congélateur sont stockées localement sur votre appareil. Nous ne collectons, ne partageons et ne vendons jamais vos données personnelles.</p>
+            <p>Vos inventaires de congélateur vous appartiennent entièrement. FreezerLog fonctionne 100% hors ligne pour vos listes d'articles.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>FreezerLog © 2025. Tous droits réservés.</p>
+        <p>Questions? Contactez-nous à <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a></p>
+    </footer>
+</body>
+</html>
+```

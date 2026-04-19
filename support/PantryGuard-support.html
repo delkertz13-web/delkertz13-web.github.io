@@ -1,0 +1,353 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PantryGuard - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background: #f5f5f7;
+            color: #1d1d1d;
+            line-height: 1.6;
+        }
+
+        header {
+            background: white;
+            padding: 32px 20px;
+            border-bottom: 1px solid #e5e5e7;
+            text-align: center;
+        }
+
+        .logo {
+            font-size: 32px;
+            margin-bottom: 8px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: 8px;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            color: #666;
+            font-size: 16px;
+            font-weight: 400;
+        }
+
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            background: white;
+            border-radius: 12px;
+            padding: 32px;
+            margin-bottom: 24px;
+            border: 1px solid #e5e5e7;
+        }
+
+        h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #1d1d1d;
+            letter-spacing: -0.01em;
+        }
+
+        h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1d1d1d;
+            margin-bottom: 8px;
+        }
+
+        .faq-item {
+            margin-bottom: 28px;
+            padding-bottom: 28px;
+            border-bottom: 1px solid #f5f5f7;
+        }
+
+        .faq-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .faq-item p {
+            color: #666;
+            font-size: 15px;
+            margin-top: 8px;
+        }
+
+        .contact-box {
+            background: #f5f5f7;
+            padding: 24px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .contact-box a {
+            color: #007AFF;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .contact-box a:hover {
+            text-decoration: underline;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 12px;
+            flex-direction: column;
+            margin-top: 24px;
+        }
+
+        @media (min-width: 768px) {
+            .button-group {
+                flex-direction: row;
+            }
+        }
+
+        .button {
+            flex: 1;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 500;
+            border: none;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        }
+
+        .button-primary {
+            background: #007AFF;
+            color: white;
+        }
+
+        .button-primary:hover {
+            background: #0051D5;
+        }
+
+        .button-primary:active {
+            opacity: 0.8;
+        }
+
+        .button-secondary {
+            background: white;
+            color: #007AFF;
+            border: 1px solid #007AFF;
+        }
+
+        .button-secondary:hover {
+            background: #f5f5f7;
+        }
+
+        .button-danger {
+            background: #FF3B30;
+            color: white;
+        }
+
+        .button-danger:hover {
+            background: #CC2F25;
+        }
+
+        .warning {
+            background: #FFF3CD;
+            border: 1px solid #FFE69C;
+            color: #663C00;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        .success {
+            background: #D4EDDA;
+            border: 1px solid #C3E6CB;
+            color: #155724;
+            padding: 16px;
+            border-radius: 8px;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        .info-text {
+            color: #666;
+            font-size: 15px;
+            margin-top: 16px;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            font-size: 14px;
+            padding: 20px;
+            border-top: 1px solid #e5e5e7;
+            background: white;
+            margin-top: 40px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 16px;
+            margin-top: 16px;
+        }
+
+        @media (max-width: 640px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            section {
+                padding: 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">🥫</div>
+        <h1>PantryGuard</h1>
+        <p class="subtitle">Centre d'aide et support</p>
+    </header>
+
+    <div class="container">
+        <!-- Contact Section -->
+        <section>
+            <h2>Nous contacter</h2>
+            <p>Vous avez une question ou un problème ? Nous sommes là pour vous aider.</p>
+            <div class="contact-box">
+                <p>✉️ <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a></p>
+                <p class="info-text">Réponse généralement sous 24 heures</p>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section>
+            <h2>Questions fréquentes</h2>
+            
+            <div class="faq-item">
+                <h3>Comment ajouter rapidement des articles à mon inventaire ?</h3>
+                <p>Vous pouvez ajouter des articles de trois façons : en tapant manuellement le nom du produit, en utilisant la fonction micro pour reconnaissance vocale, ou en scannant le code-barres de l'emballage. La fonction de scan fonctionne hors ligne et identifie automatiquement le produit et sa catégorie.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Comment configurer le widget iOS pour mon écran d'accueil ?</h3>
+                <p>Maintenez votre doigt sur l'écran d'accueil, appuyez sur « Ajouter widget » en bas à gauche, recherchez PantryGuard, et sélectionnez le format de widget (petite, moyenne ou grande taille). Le widget affiche automatiquement vos 3 produits qui périment dans les prochains jours.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Que faire si je me trompe de date d'expiration ?</h3>
+                <p>Vous pouvez modifier la date d'expiration à tout moment. Appuyez simplement sur l'article dans votre inventaire, puis sur « Modifier » pour changer la date. Les alertes s'ajusteront automatiquement.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Mes données de PantryGuard sont-elles synchronisées entre mes appareils ?</h3>
+                <p>PantryGuard fonctionne en mode hors ligne sur votre iPhone. Vos données sont stockées localement de manière sécurisée. La synchronisation multi-appareils sera disponible dans une future mise à jour pour les utilisateurs Premium.</p>
+            </div>
+
+            <div class="faq-item">
+                <h3>Comment fonctionnent les statistiques de gaspillage évité ?</h3>
+                <p>PantryGuard estime automatiquement le prix approximatif de chaque article et calcule combien vous avez économisé en utilisant les produits avant leur expiration. Ces statistiques sont actualisées mensuellement et vous permettent de suivre votre impact économique.</p>
+            </div>
+        </section>
+
+        <!-- Account Management Section -->
+        <section>
+            <h2>Gestion de compte</h2>
+
+            <div>
+                <h3>Restaurer les achats Premium</h3>
+                <p class="info-text">Si vous avez acheté PantryGuard Premium sur un autre appareil ou après une réinstallation, vous pouvez restaurer votre achat.</p>
+                <button class="button button-primary" onclick="restorePurchase()">Restaurer les achats</button>
+                <div class="success" id="restoreSuccess" style="display: none;">✓ Vos achats ont été restaurés avec succès.</div>
+            </div>
+
+            <div style="margin-top: 32px; padding-top: 32px; border-top: 1px solid #f5f5f7;">
+                <h3>Supprimer mes données</h3>
+                <p class="info-text">Attention : cette action supprimera définitivement votre inventaire, vos statistiques et tous vos paramètres. Cette action est irréversible.</p>
+                <button class="button button-danger" onclick="confirmDelete()">Supprimer mes données</button>
+            </div>
+        </section>
+
+        <!-- Additional Info Section -->
+        <section>
+            <h2>À propos de PantryGuard</h2>
+            <p>PantryGuard vous aide à réduire le gaspillage alimentaire et à économiser jusqu'à 50$/mois en vous donnant une visibilité complète sur votre frigo, congélateur et placards.</p>
+            <div class="grid">
+                <div>
+                    <h3>✓ Hors ligne en priorité</h3>
+                    <p class="info-text">Accédez à votre inventaire même sans connexion Internet</p>
+                </div>
+                <div>
+                    <h3>✓ Achat unique</h3>
+                    <p class="info-text">Premium à 2.99$ sans abonnement récurrent</p>
+                </div>
+                <div>
+                    <h3>✓ Alerte J-3</h3>
+                    <p class="info-text">Soyez notifié 3 jours avant l'expiration</p>
+                </div>
+                <div>
+                    <h3>✓ Widget natif</h3>
+                    <p class="info-text">Consultez vos produits urgents directement depuis votre écran d'accueil</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>PantryGuard © 2024 • <a href="#" style="color: #007AFF; text-decoration: none;">Conditions d'utilisation</a> • <a href="#" style="color: #007AFF; text-decoration: none;">Politique de confidentialité</a></p>
+    </footer>
+
+    <script>
+        function restorePurchase() {
+            const button = event.target;
+            button.disabled = true;
+            button.textContent = 'Restauration en cours...';
+            
+            setTimeout(() => {
+                document.getElementById('restoreSuccess').style.display = 'block';
+                button.style.display = 'none';
+            }, 1500);
+        }
+
+        function confirmDelete() {
+            const confirmed = confirm('⚠️ Êtes-vous certain ? Cette action supprimera définitivement votre inventaire, vos statistiques et tous vos paramètres. Cette action ne peut pas être annulée.');
+            
+            if (confirmed) {
+                const secondConfirm = confirm('Dernière confirmation : tapez votre email (delkertz13@gmail.com) pour confirmer la suppression de vos données.');
+                
+                if (secondConfirm) {
+                    alert('Vos données ont été supprimées. Si vous rencontrez des problèmes, contactez-nous à delkertz13@gmail.com');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
+```

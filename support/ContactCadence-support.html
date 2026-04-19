@@ -1,0 +1,294 @@
+```html
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContactCadence - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', sans-serif;
+            background-color: #f5f5f7;
+            color: #1d1d1d;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background-color: white;
+            border-bottom: 1px solid #e5e5e7;
+            margin-bottom: 40px;
+        }
+        
+        header h1 {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #007AFF;
+        }
+        
+        header p {
+            font-size: 16px;
+            color: #86868b;
+        }
+        
+        .section {
+            background-color: white;
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            color: #1d1d1d;
+            border-bottom: 2px solid #007AFF;
+            padding-bottom: 10px;
+        }
+        
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            background-color: #f5f5f7;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        
+        .contact-icon {
+            font-size: 24px;
+            color: #007AFF;
+        }
+        
+        .contact-details h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #1d1d1d;
+        }
+        
+        .contact-details a {
+            color: #007AFF;
+            text-decoration: none;
+            font-size: 14px;
+        }
+        
+        .contact-details a:hover {
+            text-decoration: underline;
+        }
+        
+        .faq-item {
+            margin-bottom: 25px;
+            border-left: 3px solid #007AFF;
+            padding-left: 20px;
+        }
+        
+        .faq-item h3 {
+            font-size: 16px;
+            font-weight: 600;
+            color: #1d1d1d;
+            margin-bottom: 10px;
+            cursor: pointer;
+            user-select: none;
+        }
+        
+        .faq-item h3:hover {
+            color: #007AFF;
+        }
+        
+        .faq-item p {
+            font-size: 14px;
+            color: #555;
+            line-height: 1.8;
+        }
+        
+        .action-button {
+            display: inline-block;
+            padding: 12px 24px;
+            background-color: #007AFF;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 14px;
+            margin-top: 15px;
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .action-button:hover {
+            background-color: #0051d5;
+        }
+        
+        .action-button.secondary {
+            background-color: #e5e5e7;
+            color: #007AFF;
+            margin-right: 10px;
+        }
+        
+        .action-button.secondary:hover {
+            background-color: #d1d1d6;
+        }
+        
+        .action-button.danger {
+            background-color: #ff3b30;
+        }
+        
+        .action-button.danger:hover {
+            background-color: #cc2f26;
+        }
+        
+        .button-group {
+            margin-top: 15px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        .info-box {
+            background-color: #f5f5f7;
+            border-left: 4px solid #007AFF;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 6px;
+            font-size: 14px;
+            color: #555;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: #86868b;
+            font-size: 12px;
+            border-top: 1px solid #e5e5e7;
+            margin-top: 40px;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 24px;
+            }
+            
+            .section {
+                padding: 20px;
+            }
+            
+            .contact-info {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>ContactCadence</h1>
+        <p>Maintenez vos relations au rythme qui vous convient</p>
+    </header>
+    
+    <div class="container">
+        <!-- Section Contact -->
+        <div class="section">
+            <h2>Nous Contacter</h2>
+            <p>Vous avez une question ou rencontrez un problème ? Notre équipe de support est là pour vous aider.</p>
+            <div class="contact-info">
+                <div class="contact-icon">✉️</div>
+                <div class="contact-details">
+                    <h3>Email de Support</h3>
+                    <a href="mailto:delkertz13@gmail.com">delkertz13@gmail.com</a>
+                    <p style="margin-top: 8px; font-size: 13px; color: #86868b;">Temps de réponse : généralement sous 24h</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Section FAQ -->
+        <div class="section">
+            <h2>Questions Fréquentes</h2>
+            
+            <div class="faq-item">
+                <h3>📱 Comment importer mes contacts depuis l'app Contacts iOS ?</h3>
+                <p>Ouvrez ContactCadence, allez dans l'onglet "Paramètres", puis sélectionnez "Importer des Contacts". L'app vous demandera la permission d'accéder à vos contacts iOS, puis importera tous vos contacts en quelques secondes. Vous pourrez ensuite ajouter la fréquence de contact souhaitée pour chacun.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>🔔 Les notifications me dérangent. Puis-je les désactiver ?</h3>
+                <p>Oui, absolument. Vous pouvez gérer les notifications de trois façons : (1) désactiver les notifications pour une personne spécifique en appuyant sur son profil, (2) ajuster l'heure de réception des rappels dans les Paramètres, ou (3) désactiver complètement les notifications dans les paramètres de l'app iOS. Le tableau de bord "Qui contacter aujourd'hui" reste accessible même sans notifications.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>💾 Où sont stockées mes données et sont-elles sécurisées ?</h3>
+                <p>ContactCadence fonctionne en mode 100% hors ligne. Toutes vos données de contacts et vos notes sont stockées uniquement sur votre appareil iOS, jamais sur nos serveurs. Cela signifie que vos informations restent privées et sont inaccessibles même en cas de perte de connexion Internet. Vos données sont protégées par le chiffrement standard d'iOS.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>💳 Combien de contacts puis-je ajouter en version gratuite ?</h3>
+                <p>La version gratuite de ContactCadence vous permet de gérer jusqu'à 10 contacts avec toutes les fonctionnalités. Pour ajouter plus de contacts et déverrouiller les capacités complètes, vous pouvez acheter la version complète via un achat unique de 2,99 €. Aucun abonnement n'est requis - c'est un achat unique, permanent et sans durée limitée.</p>
+            </div>
+            
+            <div class="faq-item">
+                <h3>📝 Comment ajouter des notes au sujet d'une personne ?</h3>
+                <p>Ouvrez le profil d'un contact et appuyez sur "Journal de notes". Vous pouvez y ajouter des informations importantes comme les sujets abordés lors de votre dernière conversation, les projets en cours, les passions, ou tout détail personnel important. Ces notes vous aident à avoir des conversations plus personnelles et significatives lors de votre prochain contact.</p>
+            </div>
+        </div>
+        
+        <!-- Section Restore Purchase -->
+        <div class="section">
+            <h2>Restaurer mes Achats</h2>
+            <p>Si vous avez acheté la version complète de ContactCadence sur un autre appareil ou après une réinstallation, vous pouvez restaurer votre achat.</p>
+            <div class="info-box">
+                <strong>ℹ️ Note importante :</strong> Utilisez le même identifiant Apple que celui utilisé pour effectuer l'achat initial.
+            </div>
+            <div class="button-group">
+                <button class="action-button">Restaurer mes Achats</button>
+            </div>
+        </div>
+        
+        <!-- Section Delete Data -->
+        <div class="section">
+            <h2>Supprimer Mes Données</h2>
+            <p>Vous pouvez supprimer toutes vos données de ContactCadence de manière permanente. Cette action est irréversible.</p>
+            <div class="info-box">
+                <strong>⚠️ Attention :</strong> La suppression de vos données supprimera tous vos contacts, vos notes, vos historiques d'interaction et vos paramètres. Cette action ne peut pas être annulée.
+            </div>
+            <div class="button-group">
+                <button class="action-button secondary">Télécharger mes Données</button>
+                <button class="action-button danger">Supprimer Toutes mes Données</button>
+            </div>
+        </div>
+        
+        <!-- Section Confidentialité -->
+        <div class="section">
+            <h2>Confidentialité et Conditions</h2>
+            <p>ContactCadence respecte votre vie privée. Pour plus d'informations :</p>
+            <div class="button-group">
+                <a href="#" class="action-button secondary" style="text-decoration: none;">Politique de Confidentialité</a>
+                <a href="#" class="action-button secondary" style="text-decoration: none;">Conditions d'Utilisation</a>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>ContactCadence &copy; 2025. Tous droits réservés.<br>
+        Version 1.0 - Optimisée pour iOS 14 et versions ultérieures</p>
+    </footer>
+</body>
+</html>
+```
