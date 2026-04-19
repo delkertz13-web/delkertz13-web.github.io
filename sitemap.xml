@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url><loc>https://delkertz13-web.github.io/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+
+  <!-- Landing pages -->
+  <url><loc>https://delkertz13-web.github.io/apps/DebtMap.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/PantryGuard.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/ReturnPal.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/PostureBreak.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/ContactCadence.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/FreezerLog.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/HouseCheck.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/SinkFund.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/DryCount.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/CardOptimizer.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/FlipLedger.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://delkertz13-web.github.io/apps/MedBillTracker.html</loc><changefreq>monthly</changefreq><priority>0.9</priority></url>
+
+  <!-- Bridge pages -->
+  <url><loc>https://delkertz13-web.github.io/bridge/DebtMap.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/PantryGuard.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/ReturnPal.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/PostureBreak.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/ContactCadence.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/FreezerLog.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/HouseCheck.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/SinkFund.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/DryCount.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/CardOptimizer.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/FlipLedger.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://delkertz13-web.github.io/bridge/MedBillTracker.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+
+  <!-- Privacy pages -->
+  <url><loc>https://delkertz13-web.github.io/privacy/DebtMap.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/PantryGuard.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/ReturnPal.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/PostureBreak.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/ContactCadence.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/FreezerLog.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/HouseCheck.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/SinkFund.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/DryCount.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/CardOptimizer.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/FlipLedger.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/privacy/MedBillTracker.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+
+  <!-- Support pages -->
+  <url><loc>https://delkertz13-web.github.io/support/DebtMap-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/PantryGuard-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/ReturnPal-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/PostureBreak-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/ContactCadence-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/FreezerLog-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/HouseCheck-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/SinkFund-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/DryCount-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/CardOptimizer-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/FlipLedger-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+  <url><loc>https://delkertz13-web.github.io/support/MedBillTracker-support.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
+
+</urlset>
